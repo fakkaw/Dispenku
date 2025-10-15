@@ -1,0 +1,111 @@
+Baik! Berikut **desain konsep aplikasi “Kurikulum Vitae Dispensasi”** untuk pengajuan **surat izin dispensasi siswa SMKN 1 Bawang**. Desain ini berbentuk **deskripsi tampilan dan fitur**, bukan kode — agar mudah dipahami dan bisa dijadikan acuan untuk pembuatan di Figma atau aplikasi sebenarnya.
+
+---
+
+## 🎓 **Nama Aplikasi: DispenKU – Dispensasi Siswa SMKN 1 Bawang**
+
+### 📱 **1. Halaman Beranda**
+
+**Tujuan:** Tampilan awal aplikasi yang menjelaskan fungsi dan cara kerja aplikasi.
+**Isi:**
+
+* Logo SMKN 1 Bawang
+* Nama aplikasi: *DispenKU*
+* Deskripsi singkat:
+
+  > “Ajukan surat izin dispensasi dengan cepat dan mudah. Isi data, alasan, dan kirim secara online ke pihak sekolah.”
+* Tombol:
+
+  * **Ajukan Dispensasi Sekarang**
+  * **Lihat Riwayat Pengajuan**
+
+---
+
+### 🧍‍♂️ **2. Halaman Data Diri (Formulir Dispensasi)**
+
+**Tujuan:** Pengguna (siswa) mengisi data untuk pengajuan izin.
+**Isi Kolom Formulir:**
+
+1. **Nama Lengkap** (otomatis atau input manual)
+2. **NIS (Nomor Induk Siswa)**
+3. **Kelas / Jurusan** (dropdown: X, XI, XII dan jurusannya)
+4. **Tanggal Keluar Sekolah** (date picker)
+5. **Jam Keluar** (time picker)
+6. **Tahun Ajaran** (misalnya: 2025/2026)
+7. **Alasan Dispensasi** (textarea, contoh: “Menghadiri acara keluarga”, “Sakit”, dll)
+8. **Bukti Pendukung (opsional)**
+
+   * Upload file/foto surat atau bukti kegiatan.
+9. **Tombol Kirim Pengajuan**
+
+Setelah dikirim:
+
+* Muncul notifikasi:
+
+  > ✅ “Pengajuan dispensasi Anda telah dikirim ke pihak sekolah. Mohon menunggu konfirmasi.”
+
+---
+
+### 🧾 **3. Halaman Status & Riwayat Pengajuan**
+
+**Tujuan:** Melihat hasil atau riwayat izin yang telah diajukan.
+**Isi:**
+
+* Daftar pengajuan sebelumnya (tabel atau card)
+
+  * Tanggal pengajuan
+  * Alasan
+  * Status:
+
+    * ⏳ *Menunggu Konfirmasi*
+    * ✅ *Disetujui*
+    * ❌ *Ditolak*
+* Jika disetujui → dapat mengunduh **Surat Dispensasi Resmi (PDF)**
+
+---
+
+### 🧑‍🏫 **4. Halaman Petunjuk & Informasi Sekolah**
+
+**Isi:**
+
+* Panduan mengajukan dispensasi:
+
+  1. Isi data dengan benar.
+  2. Tulis alasan yang jelas.
+  3. Tunggu konfirmasi dari guru BK atau wali kelas.
+  4. Unduh surat jika sudah disetujui.
+* Kontak sekolah:
+
+  * 📍 Alamat: SMKN 1 Bawang
+  * 📞 Telp: (nomor sekolah)
+  * ✉️ Email: [smkn1bawang@email.com](mailto:smkn1bawang@email.com)
+
+---
+
+### ⚙️ **5. Halaman Admin / Guru (opsional)**
+
+Khusus pihak sekolah:
+
+* Melihat daftar pengajuan
+* Menyetujui atau menolak
+* Menambahkan catatan
+* Mengunduh laporan rekap pengajuan
+
+---
+
+### 🎨 **Konsep Desain Visual**
+
+* **Warna utama:** Biru tua (#004AAD) dan putih
+* **Ikon & ilustrasi:** gaya flat minimalis
+* **Font:** Poppins / Nunito
+* **Navigasi bawah (bottom bar):**
+
+  * 🏠 Beranda
+  * 📄 Ajukan
+  * 📋 Riwayat
+  * ℹ️ Info
+
+---
+
+Apakah kamu ingin saya bantu **buatkan tampilan mockup-nya (gambar UI-nya)** seperti di Figma (tampilan halaman demi halaman)?
+Kalau iya, aku bisa buatkan **desain visualnya** agar bisa kamu lihat bentuk aplikasinya.
